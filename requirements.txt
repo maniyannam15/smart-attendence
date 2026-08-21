@@ -1,0 +1,6 @@
+opencv-python
+numpy
+pandas
+openpyxl
+# Optional: install face-recognition only if Visual Studio Build Tools are available on Windows
+# face-recognition
